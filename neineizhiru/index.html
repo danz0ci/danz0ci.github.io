@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>内内植入害羞草_私密养护植物配方_舒缓敏感肌护理</title>
+<meta name="description" content="内内植入害羞草专注私密舒适护理，以害羞草植物提取与柔软面料结合，提供亲肤抑菌、温和舒缓的日常养护方案，适合敏感肌与久坐人群。">
+<meta name="keywords" content="内内植入害羞草,害羞草私密护理,植物舒缓内裤,敏感肌内衣,私密养护">
+<meta name="author" content="内内植入害羞草">
+<meta property="og:title" content="内内植入害羞草_私密养护植物配方_舒缓敏感肌护理">
+<meta property="og:description" content="以内衣为载体融入害羞草植物配方，打造温和亲肤的私密日常护理体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f7a63;
+  --brand-deep:#0f4f40;
+  --brand-soft:#e3f3ee;
+  --accent:#c86a8a;
+  --accent-soft:#fbeaf0;
+  --ink:#22302c;
+  --ink-soft:#54655f;
+  --line:#d7e3df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,79,64,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.35vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:9999}
+.skip:focus{left:1rem;top:1rem}
+.container{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+h2{font-size:clamp(1.5rem,2.4vw,2.1rem);color:var(--brand-deep)}
+h3{font-size:clamp(1.08rem,1.4vw,1.3rem)}
+p{margin:0 0 1em}
+.section{padding:clamp(3rem,6vw,5.5rem) 0}
+.section-alt{background:linear-gradient(180deg,#ffffff 0%,#f1f8f5 100%)}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--brand);text-transform:uppercase;font-weight:700;margin-bottom:.6rem}
+.lead{color:var(--ink-soft);max-width:62ch}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep)}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#7fceb8);
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+  box-shadow:0 4px 12px rgba(31,122,99,.35);
+}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink-soft);transition:.25s ease;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-soft);color:var(--brand-deep)}
+nav.main-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:42px;display:grid;place-items:center;cursor:pointer;
+  color:var(--brand-deep);font-size:1rem;transition:.2s;
+}
+.icon-btn:hover{background:var(--brand-soft);border-color:var(--brand)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.hamburger{display:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60% 70% at 12% 10%,#e8f7f1 0%,transparent 60%),
+    radial-gradient(50% 60% at 92% 0%,#fdeef4 0%,transparent 55%),
+    var(--bg);
+  padding:clamp(2.5rem,5vw,4.5rem) 0 clamp(2rem,4vw,3.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero h1{font-size:clamp(1.95rem,4.4vw,3.15rem);color:var(--brand-deep)}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,var(--brand-soft) 62%)}
+.hero p.lead{font-size:clamp(1rem,1.2vw,1.1rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,122,99,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,122,99,.34)}
+.btn-ghost{background:#fff;border-color:var(--brand);color:var(--brand-deep)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--brand-deep);outline-offset:3px}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3.2;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:14px;padding:.65rem .95rem;font-size:.84rem;color:var(--brand-deep);
+  font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.12);line-height:1.5;
+}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.2rem,2vw,1.6rem);color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.search-wrap{position:relative;flex:1 1 240px;max-width:360px}
+.search-wrap input{
+  width:100%;padding:.65rem .9rem .65rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.94rem;color:var(--ink);
+  transition:.2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.search-wrap .s-ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9ddd1}
+.card .thumb{overflow:hidden;aspect-ratio:16/10;background:var(--brand-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.07)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{color:var(--brand-deep);margin-bottom:.4rem}
+.card-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;font-size:.84rem;color:var(--ink-soft)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;
+  color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.pill{
+  display:inline-block;font-size:.72rem;letter-spacing:.06em;background:var(--brand-soft);
+  color:var(--brand-deep);border-radius:999px;padding:.18rem .65rem;margin-bottom:.55rem;
+}
+.no-result{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0}
+
+/* feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;transition:.28s;
+}
+.feature:hover{border-color:#b9ddd1;box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature .ico{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.25rem;margin-bottom:.9rem;
+}
+.feature h3{color:var(--brand-deep)}
+.feature p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:5/4;object-fit:cover;transition:transform .6s}
+.split figure:hover img{transform:scale(1.05)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.15rem;height:1.15rem;
+  border-radius:50%;background:var(--brand);color:#fff;font-size:.72rem;
+  display:grid;place-items:center;line-height:1;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--brand-soft);
+  display:block;margin-bottom:.3rem;letter-spacing:.05em;
+}
+.step h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:860px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arw{transition:transform .3s ease;color:var(--brand)}
+.faq-item.open .faq-q .arw{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* subscribe */
+.subscribe-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 65%,#4aa78c);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.subscribe-band h2{color:#fff}
+.subscribe-band p{color:#dff0ea;margin-bottom:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input[type="email"]{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:999px;border:0;
+  font-size:.95rem;color:var(--ink);
+}
+.form-row input[type="email"]:focus{outline:3px solid rgba(255,255,255,.55)}
+.form-row .btn{background:#fff;color:var(--brand-deep)}
+.form-row .btn:hover{background:#eaf7f2}
+.form-msg{font-size:.85rem;margin-top:.6rem;color:#d4f0e5;min-height:1.2em}
+
+/* footer */
+footer.site{background:#0f2a23;color:#c8dfd7;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.5rem}
+footer.site a{color:#a9cabf;font-size:.9rem;transition:.2s}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8fb3a7}
+.foot-brand p{font-size:.9rem;color:#a9cabf;max-width:36ch}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,42,35,.55);display:none;
+  place-items:center;z-index:400;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;
+  padding:1.6rem 1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{color:var(--brand-deep);margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--ink-soft)}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:.6rem}
+.modal .btn-ghost{padding:.5rem 1.1rem;font-size:.88rem}
+
+/* back to top */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,122,99,.4);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  font-size:1.05rem;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-deep)}
+.back-top:focus-visible{outline:2px solid var(--brand-deep);outline-offset:3px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .split{grid-template-columns:1fr}
+  .subscribe-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .hamburger{display:grid}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 26px rgba(0,0,0,.08);
+    display:none;padding:.8rem 5vw 1.2rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.7rem .9rem;border-radius:10px}
+  .stat-row{grid-template-columns:1fr;gap:.6rem}
+  .stat{display:flex;align-items:center;justify-content:space-between;text-align:left}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-bar">
+    <a class="logo" href="#top" aria-label="内内植入害羞草首页">
+      <span class="mark" aria-hidden="true">草</span>
+      <span>内内植入害羞草</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept">品牌理念</a></li>
+        <li><a href="#products">植萃系列</a></li>
+        <li><a href="#tech">工艺要点</a></li>
+        <li><a href="#usage">日常用法</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="copyLinkBtn" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+      <button class="icon-btn hamburger" id="hamburger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">植物系私密日常养护</span>
+        <h1>内内植入害羞草，让<em>贴身陪伴</em>更温和</h1>
+        <p class="lead">内内植入害羞草把害羞草（含羞草）叶提取物与亲肤纤维编织在一起，围绕敏感部位的真实感受重新设计剪裁与触感。我们相信，日常穿着的舒适不该依赖强刺激成分，而应来自植物本身的柔和力量与贴合身体的细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看植萃系列</a>
+          <a class="btn btn-ghost" href="#usage">了解正确用法</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>12 道</b><span>面料柔化检测工序</span></div>
+          <div class="stat"><b>0 香精</b><span>不添加刺激性香精</span></div>
+          <div class="stat"><b>24h</b><span>透气微循环结构</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=1000&q=80" alt="内内植入害羞草系列贴身织物的柔和纤维质感特写" loading="eager">
+        <figcaption class="hero-badge">害羞草叶提取 · 亲肤纤维<br>敏感肌日常穿着之选</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="concept" aria-labelledby="concept-title">
+    <div class="container">
+      <span class="eyebrow">品牌理念</span>
+      <h2 id="concept-title">为什么把害羞草放进贴身织物</h2>
+      <p class="lead">害羞草是一种对触碰敏感的植物，叶片在轻触后缓缓收拢，再在安静中舒展。我们借用这种特性作为设计隐喻：贴身衣物应当懂得“退让”，在摩擦与闷热出现之前，用柔软的纤维和植物成分给肌肤留出呼吸的余地。</p>
+      <div class="split" style="margin-top:2rem">
+        <div>
+          <h3>从植物到肌理的三层思路</h3>
+          <p>内内植入害羞草并非简单地在布料上添加植物粉末。我们先对害羞草叶提取物做脱色与稳定化处理，再通过微胶囊方式融入纤维表层，让有效成分在体温与湿度的缓慢作用下均匀释放，避免一次性高浓度带来的不适。</p>
+          <p>同时，纤维本身采用细旦长丝与天然棉的混纺结构，厚度控制在贴肤无负担的区间，边缘以平缝工艺收起，减少硬质接缝对敏感区域的持续摩擦。</p>
+          <ul class="check-list">
+            <li>低敏配方：不含香精、荧光增白剂与刺激性助剂</li>
+            <li>微胶囊缓释：让植物成分贴合穿着时长逐步释放</li>
+            <li>透气导湿：蜂窝状微孔结构帮助湿气快速散出</li>
+            <li>无骨平缝：边缘柔顺贴合，减少行走时的摩擦感</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=80" alt="害羞草植物叶片在阳光下舒展，象征内内植入害羞草的温和理念" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="products" aria-labelledby="products-title">
+    <div class="container">
+      <span class="eyebrow">植萃系列</span>
+      <h2 id="products-title">内内植入害羞草产品矩阵</h2>
+      <p class="lead">按使用场景与面料厚度划分为四个方向，每一种都围绕敏感部位的温和体验做取舍。可通过下方搜索或标签快速筛选。</p>
+
+      <div class="toolbar" style="margin-top:1.6rem">
+        <div class="search-wrap">
+          <span class="s-ico" aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索系列关键词，如 敏感肌 / 运动" aria-label="搜索产品系列">
+        </div>
+        <div class="tags" id="tagGroup" role="group" aria-label="标签筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="敏感肌">敏感肌</button>
+          <button class="tag" data-tag="运动">运动</button>
+          <button class="tag" data-tag="静养">静养</button>
+          <button class="tag" data-tag="睡眠">睡眠</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tag="敏感肌" data-keyword="敏感肌 低敏 日常 亲肤">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80" alt="内内植入害羞草敏感肌日常款采用低敏亲肤面料" loading="lazy"></div>
+          <div class="card-body">
+            <span class="pill">敏感肌</span>
+            <h3>低敏日常款</h3>
+            <p>以害羞草叶提取物搭配精梳棉，成分表精简至必要项，适合换季或皮肤状态不稳定时穿着。腰口采用宽幅软弹设计，久坐不勒。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="126"><span aria-hidden="true">♡</span> <span class="num">126</span></button>
+              <span>微胶囊缓释 · 中厚</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="运动" data-keyword="运动 透气 导湿 跑步 健身">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=80" alt="内内植入害羞草运动速干款帮助跑步后快速散湿" loading="lazy"></div>
+          <div class="card-body">
+            <span class="pill">运动</span>
+            <h3>透气速干款</h3>
+            <p>蜂窝导湿结构在出汗后迅速把湿气推离皮肤表面，害羞草提取物帮助维持干爽后的舒适触感。适合跑步、骑行与健身房场景。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="98"><span aria-hidden="true">♡</span> <span class="num">98</span></button>
+              <span>蜂窝导湿 · 轻薄</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="静养" data-keyword="静养 舒缓 轻薄 久坐">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=80" alt="内内植入害羞草静养舒缓款适合办公室久坐人群" loading="lazy"></div>
+          <div class="card-body">
+            <span class="pill">静养</span>
+            <h3>静养舒缓款</h3>
+            <p>针对办公室久坐人群，面料密度略低、回弹性更好，久坐后起身时不易卷边。害羞草成分在温和状态下持续作用，减少闷热带来的紧绷感。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="143"><span aria-hidden="true">♡</span> <span class="num">143</span></button>
+              <span>低密回弹 · 中薄</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="睡眠" data-keyword="睡眠 无感 柔和 夜间">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=800&q=80" alt="内内植入害羞草睡眠无感款为夜间提供柔和贴身感受" loading="lazy"></div>
+          <div class="card-body">
+            <span class="pill">睡眠</span>
+            <h3>睡眠无感款</h3>
+            <p>几乎察觉不到接缝的立体剪裁，让夜间翻身时依旧贴合。害羞草叶提取物经过温和稳定处理，夜间长时间穿着也不会有明显厚重感。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="112"><span aria-hidden="true">♡</span> <span class="num">112</span></button>
+              <span>无骨平缝 · 超薄</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的系列，换个关键词试试，例如“敏感肌”或“运动”。</p>
+    </div>
+  </section>
+
+  <section class="section" id="tech" aria-labelledby="tech-title">
+    <div class="container">
+      <span class="eyebrow">工艺要点</span>
+      <h2 id="tech-title">让植物成分真正留在纤维里</h2>
+      <p class="lead">内内植入害羞草的核心不在添加量，而在“如何稳定地留在织物上”。我们把关键工艺拆成四个可验证的环节，方便使用者理解一件贴身衣物的完成过程。</p>
+      <div class="feature-grid" style="margin-top:2rem">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🌿</div>
+          <h3>叶提取物稳定化</h3>
+          <p>对害羞草叶提取物进行脱色、脱味与抗氧化处理，保留植物活性成分的同时，降低颜色迁移和异味残留的风险。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🧪</div>
+          <h3>微胶囊包覆</h3>
+          <p>以可降解壁材包覆有效成分，使成分在体温与湿度的缓慢作用下释放，避免一次性高浓度接触带来的刺激。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🪡</div>
+          <h3>纤维共混成型</h3>
+          <p>细旦长丝与精梳棉按比例共混，纱线柔顺度高、回弹稳定，贴肤面触感细腻，不易起球。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✅</div>
+          <h3>成品皮肤相容检测</h3>
+          <p>每一批次成品在出厂前完成皮肤相容性与洗涤后成分留存检测，确保多次水洗后仍保持温和表现。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="usage" aria-labelledby="usage-title">
+    <div class="container">
+      <span class="eyebrow">日常用法</span>
+      <h2 id="usage-title">内内植入害羞草的正确使用节奏</h2>
+      <p class="lead">贴身织物再温和，也需要配合正确的穿着与清洁方式。以下四个步骤帮助你把害羞草系列的体验稳定地延续下去。</p>
+      <div class="steps" style="margin-top:2rem">
+        <div class="step">
+          <h3>首次穿着前清洗</h3>
+          <p>用清水或中性洗涤剂手洗一遍，去除浮色与浮毛，让面料在第一次接触皮肤时保持柔和。</p>
+        </div>
+        <div class="step">
+          <h3>控制单次穿着时长</h3>
+          <p>日常建议每 4 至 6 小时更换一次，运动后及时更换，保持干爽有助于害羞草成分的温和作用。</p>
+        </div>
+        <div class="step">
+          <h3>温和洗涤方式</h3>
+          <p>水温控制在 30℃ 以下，避免漂白剂与强碱性洗涤剂，轻揉后自然阴干，不要高温烘干。</p>
+        </div>
+        <div class="step">
+          <h3>定期更换周期</h3>
+          <p>贴身衣物建议每 3 至 6 个月更新一批，出现变形、起球或失去弹性时即可更换。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:3rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=900&q=80" alt="温和手洗内内植入害羞草面料以保持害羞草成分留存" loading="lazy">
+        </figure>
+        <div>
+          <h3>关于清洁的三点提醒</h3>
+          <p>害羞草提取物附着在纤维表层，过度用力搓洗或长时间浸泡会让成分流失得更快。我们建议单独手洗、避免与粗糙织物混洗，并减少洗衣机高转速脱水。</p>
+          <p>如果皮肤正处于明显不适期，建议先减少贴身穿着时长并保持干燥；待状态平稳后，再恢复使用内内植入害羞草系列。任何护理方式都不应替代必要的专业建议。</p>
+          <ul class="check-list">
+            <li>单独清洗，避免与牛仔、毛巾等粗糙织物混洗</li>
+            <li>洗后阴干，避免阳光直晒与烘干机高温</li>
+            <li>换季收纳前彻底晾干，保持通风</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <span class="eyebrow">常见疑问</span>
+      <h2 id="faq-title">关于内内植入害羞草的问答</h2>
+      <p class="lead">我们整理了使用者最常提出的几个问题，点击展开可查看详细说明。</p>
+      <div class="faq-list" style="margin-top:1.8rem">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>害羞草成分会不会有特别的气味？</span><span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>提取物经过脱色脱味处理，成品不添加香精，正常使用下没有明显气味。初次开袋可能有轻微新织物味道，清洗一次即可消除。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>敏感肌人群可以长期穿着吗？</span><span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>系列本身按低敏方向设计，但每个人的皮肤状态不同。建议初次穿着时先短时间试穿，观察自身感受后再决定穿着时长；若出现持续不适，请暂停使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>洗过几次之后植物成分还剩多少？</span><span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>微胶囊包覆让成分释放更平缓，常规温和手洗条件下，多次水洗后仍有稳定留存。高温、漂白剂与强碱性洗涤剂会加速流失，建议避开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>四个系列怎么选更合适？</span><span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>皮肤状态易波动可优先低敏日常款；出汗较多的运动时间选透气速干款；办公室久坐选静养舒缓款；夜间或居家放松选睡眠无感款。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>内内植入害羞草适合哪些人群？</span><span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>适合重视贴身舒适、希望减少闷热紧绷感的人群，包括久坐办公、经常运动以及皮肤较为敏感的使用者。选择时以自身实际感受为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="subscribe-band">
+        <div>
+          <h2 id="contact-title">订阅内内植入害羞草的养护笔记</h2>
+          <p>每月一封，分享面料小知识、穿着建议与新品动态。留下邮箱即可收到，不发送无关推广内容。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+            <button class="btn" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>内内植入害羞草</h3>
+        <p>以内衣为载体，把害羞草植物成分与亲和贴身的面料结合，做让人安心的日常贴身养护。</p>
+      </div>
+      <div>
+        <h3>产品系列</h3>
+        <ul>
+          <li><a href="#products">低敏日常款</a></li>
+          <li><a href="#products">透气速干款</a></li>
+          <li><a href="#products">静养舒缓款</a></li>
+          <li><a href="#products">睡眠无感款</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>品牌信息</h3>
+        <ul>
+          <li><a href="#concept">品牌理念</a></li>
+          <li><a href="#tech">工艺要点</a></li>
+          <li><a href="#usage">日常用法</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li><a href="mailto:hello@xiaxiacao-care.example">hello@xiaxiacao-care.example</a></li>
+          <li>服务时间 9:00–18:00</li>
+          <li><a href="#contact">订阅养护笔记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 内内植入害羞草 版权所有</span>
+      <span>本页内容用于展示服装品牌信息</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="close-row"><button class="btn btn-ghost" id="modalClose">知道了</button></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"内内植入害羞草",
+  "description":"内内植入害羞草以内衣为载体融入害羞草植物提取物，提供亲肤、温和的私密日常护理产品。",
+  "slogan":"让贴身陪伴更温和",
+  "foundingDate":"2026",
+  "dateModified":"2026-12-03",
+  "url":"https://xiaxiacao-care.example/",
+  "logo":"https://xiaxiacao-care.example/logo.png",
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"低敏日常款"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"透气速干款"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"静养舒缓款"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"睡眠无感款"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Modal
+  var mask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask) mask.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') mask.classList.remove('show'); });
+
+  // Mobile nav
+  var hamburger = document.getElementById('hamburger');
+  var nav = document.getElementById('mainNav');
+  hamburger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      hamburger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Active nav highlight
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = nav.querySelectorAll('a[href^="#"]');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(l){
+          l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ io.observe(s); });
+
+  // Copy link
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制');
+    }
+  });
+
+  // Filter + search
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tags = document.querySelectorAll('#tagGroup .tag');
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-keyword') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (currentTag === 'all' || tag === currentTag);
+      var kwOk = (!kw || text.indexOf(kw) !== -1);
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      currentTag = t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // Like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      numEl.textContent = liked ? base + 1 : base;
+      btn.firstElementChild.textContent = liked ? '♥' : '♡';
+      if(liked) showToast('已加入心动清单');
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // Subscribe form
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subMsg.textContent = '请输入有效的邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，养护笔记将发送至 ' + val + '。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注');
+  });
+
+  // Back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Reveal animation
+  var revealEls = document.querySelectorAll('.section > .container, .feature-grid, .cards, .steps, .faq-list, .subscribe-band');
+  revealEls.forEach(function(el){ el.classList.add('reveal'); });
+  var ro = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); ro.unobserve(en.target); }
+    });
+  }, {threshold:0.12});
+  revealEls.forEach(function(el){ ro.observe(el); });
+})();
+</script>
+</body>
+</html>
